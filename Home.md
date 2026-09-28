@@ -1,4 +1,10 @@
-Welcome to the Lumen wiki!
+# Welcome to the Lumen wiki!
 
-- in process of editing
+# Finished:
+- Full map functionality feature (Press M for full map )
+
+# In the process:
+- Animals (foxes,wolves,birds)
+- Animal/Pet collecting feature (coming soon)
+
 
